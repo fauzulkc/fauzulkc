@@ -1,4 +1,4 @@
-### Designer turned engineer, now building AI products
+### I design, engineer and lead. More than ever, at agentic speed.
 
 I build AI products end to end: the agents, the MCP servers they call and the evals that check them. Behind that are nine years leading engineering: I co-founded ELO, grew it from four people to a team of 25 across engineering, QA, mobile and data, and led its engineering until August 2026; I remain a partner and adviser. Now I build Trestate, location intelligence that tells someone opening a shop whether a street suits it, orchestrating AI agents with review agents gating every release.
 
